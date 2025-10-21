@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormPdfSplit));
             this.btnSelezionaFile = new System.Windows.Forms.Button();
             this.lblPercorsoFile = new System.Windows.Forms.Label();
             this.btnDividiPDF = new System.Windows.Forms.Button();
@@ -112,6 +113,7 @@
             this.Controls.Add(this.btnDividiPDF);
             this.Controls.Add(this.lblPercorsoFile);
             this.Controls.Add(this.btnSelezionaFile);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormPdfSplit";
             this.Text = "PDF Splitting Tool";
             this.ResumeLayout(false);
